@@ -1,0 +1,3 @@
+{'code': -2014, 'msg': 'API-key format invalid.'}
+{'code': -2014, 'msg': 'API-key format invalid.'}
+{'orderId': 3341019, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '108500.25', 'symbol': 'BTCUSDT'}

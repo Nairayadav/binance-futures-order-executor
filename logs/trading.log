@@ -1,0 +1,14 @@
+2026-05-18 14:43:31,868 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-18 14:43:32,467 | ERROR | Order Error: APIError(code=-2014): API-key format invalid.
+2026-05-18 14:44:09,093 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 120000.0, 'timeInForce': 'GTC'}
+2026-05-18 14:44:09,518 | ERROR | Order Error: APIError(code=-2014): API-key format invalid.
+2026-05-18 14:56:31,914 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-18 14:56:32,367 | ERROR | Order Error: APIError(code=-2014): API-key format invalid.
+2026-05-18 14:57:02,476 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 120000.0, 'timeInForce': 'GTC'}
+2026-05-18 14:57:03,274 | ERROR | Order Error: APIError(code=-2014): API-key format invalid.
+2026-05-18 15:04:18,096 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1779096858096}
+2026-05-18 15:04:18,521 | INFO | Order Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-05-18 15:06:33,736 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1779096993736}
+2026-05-18 15:06:34,166 | INFO | Order Response: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-05-18 15:07:57,905 | INFO | Order Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-05-18 15:07:57,906 | INFO | Order Response: {'orderId': 3341019, 'status': 'FILLED', 'executedQty': 0.001, 'avgPrice': '108500.25', 'symbol': 'BTCUSDT'}
